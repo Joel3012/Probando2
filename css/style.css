@@ -1,0 +1,239 @@
+/* Tipografía base */
+:root {
+  --color-emerald: #2D5A4A;
+  --color-red: #CC0000;
+  --color-white: #FFFFFF;
+  --color-gray-100: #F5F5F5;
+  --color-gray-500: #666666;
+  --radius-md: 12px;
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: #111;
+  background: var(--color-white);
+}
+
+.container {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+}
+
+/* Navbar */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: var(--color-white);
+  border-bottom: 1px solid #eee;
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+}
+.logo {
+  color: var(--color-emerald);
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  text-decoration: none;
+  font-size: 1.25rem;
+}
+.menu { display: flex; gap: 18px; }
+.menu a {
+  color: #222;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+.menu a:hover { background: var(--color-gray-100); }
+
+.hamburger {
+  display: none;
+  background: transparent;
+  border: 0;
+  padding: 8px;
+  cursor: pointer;
+}
+.hamburger span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: #222;
+  margin: 5px 0;
+  transition: transform .3s ease, opacity .3s ease;
+}
+
+/* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: 36px;
+  padding: 48px 0 36px;
+}
+.hero__title { font-size: clamp(1.8rem, 3.2vw, 3rem); line-height: 1.15; margin: 0 0 10px; color: var(--color-emerald); }
+.hero__subtitle { color: var(--color-gray-500); margin: 0 0 20px; }
+.hero__cta { display: flex; gap: 12px; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform .02s ease, box-shadow .2s ease, background .2s ease;
+}
+.btn:active { transform: translateY(1px); }
+.btn--primary { background: var(--color-emerald); color: var(--color-white); box-shadow: var(--shadow-sm); }
+.btn--primary:hover { box-shadow: var(--shadow-md); }
+.btn--sos { background: var(--color-red); color: var(--color-white); }
+
+.hero__viewer { width: 100%; }
+.viewer3d {
+  width: 100%;
+  height: 450px; /* altura aumentada para mejor visualización */
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  background: var(--color-gray-100);
+  box-shadow: var(--shadow-md);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Visor 3D específico para presentación - más grande pero misma proporción */
+.viewer3d--presentation {
+  height: 500px; /* Más grande que el estándar */
+  max-width: 800px; /* Limitar el ancho máximo para mejor proporción */
+  margin: 0 auto; /* Centrar el contenedor */
+}
+
+/* forzar que el canvas use tamaño del contenedor */
+.viewer3d canvas {
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+}
+
+/* Features grid */
+.section { padding: 48px 0; }
+
+/* Sección especial para el visor 3D */
+.section:has(.viewer3d) {
+  padding: 60px 0;
+  background: linear-gradient(135deg, var(--color-gray-100) 0%, #ffffff 100%);
+  margin: 40px -20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: var(--radius-md);
+}
+.section__title { font-size: 1.8rem; margin: 0 0 22px; color: var(--color-emerald); }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.card {
+  background: #fff;
+  border-radius: var(--radius-md);
+  padding: 18px;
+  box-shadow: var(--shadow-sm);
+}
+.card__header { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+.card__title { margin: 0; font-size: 1.1rem; }
+.card__desc { margin: 8px 0 0; color: var(--color-gray-500); }
+
+/* Carousel */
+.carousel {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  background: var(--color-gray-100);
+}
+.carousel__track { display: flex; transition: transform .35s ease; }
+.carousel__slide { min-width: 100%; padding: 0; margin: 0; }
+.carousel__slide img { width: 100%; display: block; height: auto; }
+.carousel__controls {
+  position: absolute;
+  inset: auto 0 10px 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.carousel__btn {
+  background: rgba(0,0,0,.6);
+  color: #fff;
+  border: 0;
+  padding: 8px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+/* Footer */
+.footer { border-top: 1px solid #eee; margin-top: 30px; }
+.footer__content { padding: 16px 0; color: var(--color-gray-500); font-size: .95rem; }
+
+/* Contact */
+.form { display: grid; gap: 14px; }
+.input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-family: inherit;
+}
+.form__row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.error { color: var(--color-red); font-size: .9rem; }
+
+.socials { display: flex; gap: 10px; }
+.icon-btn { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 999px; border: 1px solid #ddd; background: #fff; }
+
+/* Responsive */
+@media (max-width: 920px) {
+  .hero { grid-template-columns: 1fr; }
+  .grid { grid-template-columns: repeat(2, 1fr); }
+  
+  .viewer3d {
+    height: 350px; /* altura reducida en tablets */
+  }
+  
+  .viewer3d--presentation {
+    height: 400px; /* altura reducida en tablets */
+    max-width: 100%; /* Usar todo el ancho disponible */
+  }
+}
+@media (max-width: 720px) {
+  .menu { position: fixed; inset: 60px 0 auto 0; background: #fff; border-bottom: 1px solid #eee; padding: 12px 16px; display: none; }
+  .menu.is-open { display: grid; gap: 8px; }
+  .hamburger { display: inline-block; }
+  .grid { grid-template-columns: 1fr; }
+  .form__row { grid-template-columns: 1fr; }
+  
+  .viewer3d {
+    height: 280px; /* altura optimizada para móviles */
+  }
+  
+  .viewer3d--presentation {
+    height: 320px; /* altura optimizada para móviles */
+    max-width: 100%;
+  }
+  
+  .section:has(.viewer3d) {
+    margin: 20px -10px;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+
+

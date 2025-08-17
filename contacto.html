@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EcuSeguro | Contacto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav">
+        <a class="logo" href="./index.html">EcuSeguro</a>
+        <button class="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="menu" class="menu" aria-label="Principal">
+          <a href="./presentacion.html">Presentación</a>
+          <a href="./emprendimiento.html">Emprendimiento</a>
+          <a href="./contacto.html">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="section">
+        <h1 class="section__title">Contáctanos</h1>
+        <form id="contact-form" class="form" novalidate>
+          <div class="form__row">
+            <input class="input" type="text" name="name" placeholder="Nombre" aria-label="Nombre" required />
+            <input class="input" type="email" name="email" placeholder="Correo" aria-label="Correo" required />
+          </div>
+          <textarea class="input" name="message" rows="5" placeholder="Mensaje" aria-label="Mensaje" required></textarea>
+          <p class="error" aria-live="polite"></p>
+          <button class="btn btn--primary" type="submit">Enviar</button>
+        </form>
+      </section>
+
+      <section class="section">
+        <h2 class="section__title">Redes y WhatsApp</h2>
+        <div class="socials">
+          <a class="icon-btn" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+          <a class="icon-btn" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">📷</a>
+          <a class="icon-btn" href="https://x.com/" target="_blank" rel="noopener" aria-label="X">𝕏</a>
+        </div>
+        <p style="margin-top:12px;">
+          <a class="btn btn--primary" style="background:#25D366" href="https://wa.me/593000000000" target="_blank" rel="noopener">Contáctanos por WhatsApp</a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__content">
+        <p>© <span id="year"></span> EcuSeguro. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="./js/main.js" defer></script>
+  </body>
+  </html>
+
+

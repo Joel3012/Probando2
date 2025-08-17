@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <rect x="260" y="70" rx="20" ry="20" width="680" height="490" fill="#ffffff" stroke="#ddd"/>
+  <rect x="300" y="110" width="600" height="80" fill="#f0f0f0"/>
+  <circle cx="340" cy="150" r="20" fill="#2D5A4A"/>
+  <rect x="380" y="130" width="480" height="40" fill="#e6edea"/>
+  <rect x="300" y="220" width="600" height="60" fill="#f9f9f9"/>
+  <rect x="300" y="300" width="600" height="60" fill="#f4f4f4"/>
+  <rect x="300" y="380" width="600" height="60" fill="#f9f9f9"/>
+  <text x="600" y="560" font-family="Poppins, Arial" font-size="32" text-anchor="middle" fill="#2D5A4A">Red comunitaria y reportes</text>
+</svg>
+

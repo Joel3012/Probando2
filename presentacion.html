@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EcuSeguro | Presentación</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <script async src="https://cdn.jsdelivr.net/npm/es-module-shims@1.10.0/dist/es-module-shims.min.js"></script>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav">
+        <a class="logo" href="./index.html">EcuSeguro</a>
+        <button class="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="menu" class="menu" aria-label="Principal">
+          <a href="./presentacion.html">Presentación</a>
+          <a href="./emprendimiento.html">Emprendimiento</a>
+          <a href="./contacto.html">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="section">
+        <h1 class="section__title">Funciones principales</h1>
+        <div class="grid">
+          <article class="card">
+            <div class="card__header">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 22C12 22 20 14.5 20 9.5C20 5.91015 17.0899 3 13.5 3C11.7408 3 10.1314 3.72871 9 4.91421C7.86863 3.72871 6.25922 3 4.5 3C0.910149 3 -2 5.91015 -2 9.5C-2 14.5 6 22 6 22H12Z" fill="#CC0000"/>
+              </svg>
+              <h3 class="card__title">Alertas de emergencia (SOS)</h3>
+            </div>
+            <p class="card__desc">Con un toque en el anillo se envía una alerta inmediata a contactos de confianza y autoridades, con ubicación en tiempo real.</p>
+            <p><a class="btn btn--sos" href="#">SOS</a></p>
+          </article>
+
+          <article class="card">
+            <div class="card__header">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M3 11L12 2L21 11V20C21 20.5523 20.5523 21 20 21H4C3.44772 21 3 20.5523 3 20V11Z" stroke="#2D5A4A" stroke-width="2"/>
+                <circle cx="12" cy="14" r="3" stroke="#2D5A4A" stroke-width="2"/>
+              </svg>
+              <h3 class="card__title">Mapas interactivos</h3>
+            </div>
+            <p class="card__desc">Visualiza zonas seguras y de riesgo con base en reportes comunitarios y fuentes oficiales. Sugerencias de rutas más seguras.</p>
+          </article>
+
+          <article class="card">
+            <div class="card__header">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 12C13.6569 12 15 10.6569 15 9C15 7.34315 13.6569 6 12 6C10.3431 6 9 7.34315 9 9C9 10.6569 10.3431 12 12 12Z" stroke="#2D5A4A" stroke-width="2"/>
+                <path d="M21 21C21 17.134 16.9706 14 12 14C7.02944 14 3 17.134 3 21" stroke="#2D5A4A" stroke-width="2"/>
+              </svg>
+              <h3 class="card__title">Red comunitaria</h3>
+            </div>
+            <p class="card__desc">Reportes colaborativos, acompañamiento virtual y respuesta más rápida gracias a la comunidad y aliados.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section__title">Galería de la app</h2>
+        <div class="carousel" aria-roledescription="carrusel">
+          <div class="carousel__track">
+            <figure class="carousel__slide">
+              <img src="./assets/images/app1.svg" loading="lazy" alt="Pantalla principal de EcuSeguro" />
+            </figure>
+            <figure class="carousel__slide">
+              <img src="./assets/images/app2.svg" loading="lazy" alt="Mapa de zonas seguras" />
+            </figure>
+            <figure class="carousel__slide">
+              <img src="./assets/images/app3.svg" loading="lazy" alt="Red comunitaria y reportes" />
+            </figure>
+          </div>
+          <div class="carousel__controls">
+            <button class="carousel__btn" data-action="prev" aria-label="Anterior">‹</button>
+            <button class="carousel__btn" data-action="next" aria-label="Siguiente">›</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section__title">✨ Anillo Inteligente de Emergencia</h2>
+        <div id="viewer3d" class="viewer3d viewer3d--presentation" aria-label="Visor 3D del anillo inteligente"></div>
+        <p class="card__desc">Explora el anillo inteligente en 3D generado programáticamente. Incluye gema roja, botón SOS y LED indicador. Usa el mouse para rotar, hacer zoom y examinar cada detalle del dispositivo de seguridad.</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__content">
+        <p>© <span id="year"></span> EcuSeguro. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="./js/main.js" defer></script>
+    <script type="module" src="./js/three-setup.js"></script>
+  </body>
+  </html>
+
+
